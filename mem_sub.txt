@@ -1,0 +1,1122 @@
+1 error9 warnings
+MEMORIAL
+DESCRITIVO
+ENTRADA DE SERVIÇO - Station Lodge
+14
+Copyright © 2019
+Engenheiros Responsáveis:
+Andreison de Castro
+Técnico em Eletrônica
+Engenheiro Eletricista
+Mestre em Computação Aplicada
+Cristian Borges
+Engenheiro Eletricista
+Engenheiro de Segurança do Trabalho
+Especialista em Gerenciamento de Projetos
+PUBLICADO POR :
+Documento. V ersão 01, 2019
+Conteúdo
+I MEMORIAL
+1 GENERALIDADES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+1.1 Introdução 9
+1.2 Cliente 9
+1.2.1 Cliente contratante . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+1.2.2 Localização da obra . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+1.3 Legislação e normas técnicas aplicáveis 10
+1.3.1 Normas ABNT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+1.3.2 Normas consultadas CPFL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+2 O PROJETO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+2.1 Descrição do projeto 11
+2.2 Dimensionamento das entradas consumidoras 11
+2.3 Dimensionamento da entrada geral 11
+2.4 Fornecimento 11
+2.5 Entrada de serviço 12
+2.5.1 Numeração entrada de serviço . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+2.5.2 Localização . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+2.5.3 Tipo de cabine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+3 ENTRADA DE SERVIÇO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+3.1 PONTO DE ENTREGA 13
+3.1.1 Ramal de ligação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+3.1.2 Ramal de entrada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+3.1.3 Poste de concreto . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+3.1.4 Responsabilidade do consumidor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+3.1.5 Muflas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+3.1.6 Eletroduto externo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+3.1.7 Caixa de passagem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+3.1.8 Dutos subterrâneos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+4 CABINE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.1 Características Construtivas cabine de transformação 15
+4.1.1 Ventilação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.1.2 Teto da cabine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.1.3 Piso da cabine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.1.4 Paredes da cabine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.1.5 Partes metálicas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.1.6 Telas de proteção . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+4.1.7 Extintor de incêndio . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+4.1.8 Placa de advertência . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+4.1.9 Iluminação da cabine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+4.1.10 Chave reserva . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+4.1.11 Barramentos de média tensão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+4.1.12 Sistema de aterramento cabine de transformação . . . . . . . . . . . . . . . . . . . . . 16
+4.1.13 Aterramento Porta . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+4.2 Cubículo 1 17
+4.2.1 Terminação interna . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+4.2.2 Para-Raio . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+4.2.3 Isolador pedestal de porcelana . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+4.2.4 Suporte para fixação de isolares . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+4.2.5 Fusíveis HH . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+4.2.6 Vergalhão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+4.2.7 Condutor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+4.3 Cubículo 2 18
+4.3.1 Sistema de proteção CPFL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+4.4 Cubículo 3 e cubículo 4 18
+4.4.1 Transformador 1 - 300kVA - Transformador 2 - 300kVA . . . . . . . . . . . . . . . . . . . 18
+4.4.2 Condutor de saída do trafo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+4.5 Caixa de distribuição 20
+4.5.1 Leitos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+4.5.2 Aterramento caixa distribuição . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+4.5.3 Barramentos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+4.5.4 Eletrodutos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+4.5.5 Condutores de baixa tensão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+4.5.6 Disjuntores Caixa de Distribuição . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+5 QUADRO DE MEDIDORES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+5.1 Disjuntor geral arranjo medidores 23
+5.2 Barramentos dos medidores 23
+5.3 Disjuntores das unidades consumidoras 24
+5.4 Sobretensão Transitória (Surtos) - DPS 24
+5.4.1 Sobretensão Transitória (Surtos) - DPS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+5.5 Aterramento quadro de medidores 24
+5.6 Condutores medidores 24
+5.6.1 Cálculo de queda de tensão Medidores . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+5.7 Medição Administrativo 29
+5.7.1 Disjuntor da administração 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+5.7.2 Chave secionadora administração 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+6 SISTEMA DE EMERGÊNCIA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+6.1 Sistema de prevenção e combate a incêndio 31
+6.2 Partida de motores 32
+7 GERADOR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+7.1 Gerador 33
+7.1.1 Descrição . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+7.1.2 Local de instalação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+7.1.3 Autonomia . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+7.2 Chave reversível de acionamento manual ou elétrico 33
+8 SISTEMA DE ATERRAMENTO EDIFICAÇÃO . . . . . . . . . . . . . . . . . . . . . . . . 35
+8.1 Sistema de aterramento para edificação 35
+8.1.1 Tipo do aterramento TNC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+8.1.2 Haste de aterramento . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+8.1.3 Conexões nas hastes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+8.1.4 O condutor malha de aterramento . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+8.1.5 Barramento de Equipotencialização Principal (BEP/LEP) . . . . . . . . . . . . . . . . . 35
+9 SISTEMA FOTOVOLTAICO DE MICROGERAÇÃO DISTRIBUÍDA . . . . . . . . . . . . . . . 37
+9.1 Descrição do sistema fotovoltaico
+9.2 Módulos fotovoltaicos - características técnicas
+9.3 Inversores - características técnicas
+9.4 Divisão dos arranjos fotovoltaicos (strings) e tensões de operação
+9.5 Aprovação da conexão e inversão do fluxo de potência
+9.6 Documentação técnica recomendada - Ligação Nova BT + Microgeração
+10 CONSIDERAÇÕES FINAIS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+10.1 DETALHES 37
+10.2 SERVIÇO DE EXECUÇÃO 37
+10.3 ASSINATURAS 37
+
+I
+1 GENERALIDADES . . . . . . . . . . . . . . . . . . . . . . 9
+1.1 Introdução
+1.2 Cliente
+1.3 Legislação e normas técnicas aplicáveis
+2 O PROJETO . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+2.1 Descrição do projeto
+2.2 Dimensionamento das entradas consumidoras
+2.3 Dimensionamento da entrada geral
+2.4 Fornecimento
+2.5 Entrada de serviço
+3 ENTRADA DE SERVIÇO . . . . . . . . . . . . . . . . 13
+3.1 PONTO DE ENTREGA
+4 CABINE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.1 Características Construtivas cabine de transforma-
+ção
+4.2 Cubículo 1
+4.3 Cubículo 2
+4.4 Cubículo 3 e cubículo 4
+4.5 Caixa de distribuição
+5 QUADRO DE MEDIDORES . . . . . . . . . . . . . 23
+5.1 Disjuntor geral arranjo medidores
+5.2 Barramentos dos medidores
+5.3 Disjuntores das unidades consumidoras
+5.4 Sobretensão Transitória (Surtos) - DPS
+5.5 Aterramento quadro de medidores
+5.6 Condutores medidores
+5.7 Medição Administrativo
+6 SISTEMA DE EMERGÊNCIA . . . . . . . . . . . . 31
+6.1 Sistema de prevenção e combate a incêndio
+6.2 Partida de motores
+7 GERADOR . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+7.1 Gerador
+7.2 Chave reversível de acionamento manual ou elé-
+trico
+8 SISTEMA DE ATERRAMENTO EDIFICAÇÃO35
+8.1 Sistema de aterramento para edificação
+9 SISTEMA FOTOVOLTAICO DE MICROGERAÇÃO DISTRIBUÍDA . . . . . . . . . . . . . . . 37
+9.1 Descrição do sistema fotovoltaico
+9.2 Módulos fotovoltaicos - características técnicas
+9.3 Inversores - características técnicas
+9.4 Divisão dos arranjos fotovoltaicos (strings) e tensões de operação
+9.5 Aprovação da conexão e inversão do fluxo de potência
+9.6 Documentação técnica recomendada - Ligação Nova BT + Microgeração
+10 CONSIDERAÇÕES FINAIS . . . . . . . . . . . . . 37
+10.1 DETALHES
+10.2 SERVIÇO DE EXECUÇÃO
+10.3 ASSINATURAS
+MEMORIAL
+
+1. GENERALIDADES
+1.1 Introdução
+Este documento tem como finalidade apresentar um projeto de nova entrada de serviço constituído
+de ramal de ligação e ramal de entrada de fornecimento de energia em um edifício de uso coletivo
+residencial.
+O dimensionamento para fornecimento de energia elétrica, será aplicado a um edifício residen-
+cial com cabine de transformação, onde todas as unidades consumidoras terão as medições em
+BT devido nenhuma das unidades possuírem carga instalada a cima de 75kW e com demanda
+calculada por meio do GED 119 adotando uma entrada de serviço subterrânea com fornecimento
+em tensão primária.
+1.2 Cliente
+1.2.1 Cliente contratante
+Nome:Station Lodge
+Endereço: Rua Doutor Vergueiro, número 12 esquina com rua Rio Branco
+CEP: 99070-170
+CNPJ: 40.209.004/0001-07
+1.2.2 Localização da obra
+Razão Social: Edifício Station Lodge
+Endereço: Rua Dr Vergueiro 12, esquina com rua Rio Branco
+CEP: 99070-170
+CNPJ: 40.209.004/0001-07
+10 Capítulo 1. GENERALIDADES
+1.3 Legislação e normas técnicas aplicáveis
+As normas relacionadas a seguir são indispensáveis à aplicação do projeto.
+1.3.1 Normas ABNT
+• ABNT NBR 5410, Instalações elétricas de baixa tensão.
+• 60898 "Disjuntores para Proteção de Sobre correntes para Instalações Domésticas e Simila-
+res”;
+• NBR IEC 60947 Parte I e Parte II “Interruptor/Seccionador BT”. NBR IEC 61643 - 1
+Dispositivos de proteção contra surtos em baixa tensão DPS - Parte 1: Dispositivos de
+proteção conectados a sistemas de distribuição de energia de baixa tensão -
+1.3.2 Normas consultadas CPFL
+• GED 13 Fornecimento em Tensão Secundária de Distribuição.
+• GED 119 -Fornecimento de Energia Elétrica a Edifícios de uso Coletivo.
+• GED 6120 - Sistema CPFL de Projetos Particulares Via Internet – Fornecimento a Edifícios
+de Uso Coletivo.
+• GED 2855 Fornecimento em Tensão Primária 15kV , 25kV e 34,5kV V olume 1;
+• GED 2856 Fornecimento em Tensão Primária 15kV , 25kV e 34,5kV - V olume 2 - Tabelas;
+• GED 2858 Fornecimento em Tensão Primária 15kV , 25kV e 34,5kV - V olume 3 - Anexos;
+• GED 2859
+• CPFL 2858 Fornecimento em Tensão Primária 15kV , 25kV e 34,5kV - V olume 3 - Anexos;
+• GED 2861 Fornecimento em Tensão Primária 15kV , 25kV e 34,5kV - V olume 4.2 - Desenhos
+• GED 4103 Rede de Distribuição Subterrânea - Simbologia para Projeto (S)
+• GED 6120 Rede de Distribuição Subterrânea - Simbologia para Projeto (S)
+• NBR 14039 Instalações elétricas de média tensão de 1,0kV a 36,2kV .
+2. O PROJETO
+2.1 Descrição do projeto
+Este memorial detalha todo projeto de uma "LIGAÇÃO NOV A - Edifício Coletivo", do empreendi-
+mento denominado Edifício Station Lodge, que contem um total de 24 pavimentos, sendo os quatro
+primeiros pavimentos da área de uso comum e 20 pavimentos, sendo 9 apartamentos por andar do
+tipo Studio, contabilizando um total de 180 apartamentos.
+2.2 Dimensionamento das entradas consumidoras
+O dimensionamento realizado das instalações consumidoras individuais foi conforme GED 119 de
+acordo com a tabela 1 B do Padrão Técnico CPFL 13 - Fornecimento em Tensão Secundária de
+Distribuição.
+De acordo com a demanda do memorial de cálculo encontramos a seguinte divisão para
+atendimento das unidades consumidoras:
+Dois Transformadores de 300KV A:
+• 180 apartamento;
+• ADM 1 - Administração 01 medição direta.
+• ADM 2 - Administração 02 medição indireta.
+2.3 Dimensionamento da entrada geral
+O dimensionamento da entrada geral foi realizado conforme Padrão Técnico CPFL GED 119
+Fornecimento de Energia Elétrica a Edifícios de uso Coletivo.
+2.4 Fornecimento
+De acordo com o GED 119, edifícios residenciais com demanda calculada superior a 400kV A será
+atendido em tensão primária.
+12 Capítulo 2. O PROJETO
+2.5 Entrada de serviço
+Será utilizada uma cabine de transformação contendo dois transformadores, estes alimentarão as
+unidades consumidoras em baixa tensão por intermédio de duas caixas de distribuição. Após ener-
+gização os equipamentos são doados para concessionária que assumirá a operação e manutenção
+das instalações elétricas primárias até o ponto de entrega (Secundário do transformador).
+2.5.1 Numeração entrada de serviço
+A entrada de serviço subterrânea será identificada com o número do prédio. Vide desenho técnico.
+2.5.2 Localização
+A localização da cabine foi projetada para se ter fácil acesso, fazendo parte integralmente do
+edifício principal dentro do limite do edifício o mais próximo da via publica, e locada no andar
+térreo possibilitando ventilação natural.
+2.5.3 Tipo de cabine
+Cabine terá espaço para dois transformadores a seco e pertencerá a CPFL, integrada a edificação. O
+cliente irá implementar toda instalação civil e elétrica da cabine, deste o ponto de conexão com
+CPFL incluindo cruzeta de sustentação das terminações primárias (muflas) e suas fixações.
+3. ENTRADA DE SERVIÇO
+3.1 PONTO DE ENTREGA
+3.1.1 Ramal de ligação
+A rede de distribuição em média tensão passa do outro lado da via pública do empreendimento
+portanto o ramal de ligação será aéreo sobre via pública até poste em calçada de frente ao empreen-
+dimento.
+Figura 3.1: Poste existente.
+14 Capítulo 3. ENTRADA DE SERVIÇO
+3.1.2 Ramal de entrada
+O Ramal de entrada originará em um poste em frete ao empreendimento o qual interligará por meio
+de entrada subterrânea que alimentará a cabine de transformação.
+3.1.3 Poste de concreto
+O poste será instalado e dimensionado pela concessionária CPFL-RGE sendo poste de concreto ou
+coluna/Pre moldado. 11m para redes 15kV .
+3.1.4 Responsabilidade do consumidor
+Após a mufla situada no poste da RGE os materiais serão de responsabilidade do consumidor.
+3.1.5 Muflas
+A blindagem dos cabos nas muflas ou terminações deve ser ligada a terra e interligada ao neutro do
+sistema.
+3.1.6 Eletroduto externo
+O eletroduto/tubo externo, para descida junto ao poste de derivação, será de aço-carbono zincado
+por imersão a quente conforme NBR-5597, NBR-5598 ou NBR-5580, com a indicação da NBR
+correspondente gravada no mesmo, dimensionado conforme a tabela 4 do documento CPFL nº 2856,
+sendo de 4"com altura de 6,0m acima do solo e ser preso ao poste com cintas ajustáveis ou arame
+zincado 12BWG, bandagens de 5 voltas espaçadas de 2 metros. Todos os cabos que fazem parte de
+um mesmo circuito, incluindo o neutro e o cabo reserva, serão instalados no mesmo eletroduto/tubo
+externo. Esses eletrodutos/tubos serão vedados nas extremidades com massa calafetadora para
+evitar a entrada de água, insetos, etc;
+3.1.7 Caixa de passagem
+Considerando que passará 4 cabos de 35mm² (conforme memorial de cálculo) no ramal subterrâneo.
+As caixas de passagens terá dimensões de 800mm x 800mm x 1200mm (1000mm de altura útil),
+com tampa de concreto ou metálica e fundo falso com pedra britada nº 2, para drenagem de água,
+com altura de 200mm.A interligação entre caixas de passagens será de eletroduto/tubo de descida à
+caixa de passagem será feita com curva de PVC ou tubo corrugado flexível de polietileno (PEAD),
+de igual diâmetro do eletroduto/tubo e envelopada em 50mm de concreto.
+3.1.8 Dutos subterrâneos
+Como será oriundo do poste instalado na calçada, será instalado a uma profundidade mínima de
+600mm, com diâmetro de 100mm (4"), devendo ser de tubo de PVC rígido com parede de 3mm no
+mínimo, envelopados em concreto, ou tubos corrugados flexíveis de polietileno (PEAD), todos de
+seção circular, com declividade mínima entre caixas de passagem de 1% , conforme desenhos em
+prancha. Passar fases em um eletroduto, neutro em outro, e um para reserva conforme norma.
+4. CABINE
+A cabine terá dois transformadores que pertencerão a CPFL. O ponto de entrega é no borne
+secundário deste equipamento. O empreendedor deverá fornecer os terminais e/ou conetores
+adequados aos cabos do ramal de entrada.O empreendedor deve implementar toda a instalação
+civil e elétrica da cabine, desde o ponto de conexão com a rede da CPFL, incluindo a cruzeta de
+sustentação das terminações primárias (muflas) e suas fixações
+4.1 Características Construtivas cabine de transformação
+4.1.1 Ventilação
+Adotado a abertura com 1,5m 2 ou 0,003m2/kV A, com as aberturas voltadas para o exterior do
+prédio, as aberturas terão pelo lado de fora, uma tela de arame no 18BWG, de malha 13mm e
+vitraux fixo na posição aberta, ou por chicana. Vide desenho técnico.
+4.1.2 Teto da cabine
+Será construído com teto em concreto armado, conforme os desenhos.
+4.1.3 Piso da cabine
+Sera de concreto armado, e não haverá ressalto para fixação da grade, para não dificultar a movi-
+mentação do transformador.
+4.1.4 Paredes da cabine
+Serão construídas com paredes de alvenaria ou concreto.
+4.1.5 Partes metálicas
+Todas as partes metálicas não energizadas da cabine, serão interligadas ao sistema de terra da
+mesma, através de fio ou cabo de bitola mínima de 25mm² de cobre nu, e conectores adequados
+(tipo terminal) para conexão de cabo-ferragens e tipo parafuso fendido para conexão cabo-cabo.
+16 Capítulo 4. CABINE
+4.1.6 Telas de proteção
+Para separar as áreas de circulação das áreas energizadas com pontos em alta tensão, devese colocar
+telas de proteção com malha máxima de 13mm de arame de aço no 12BWG. Tais telas devem ser
+instaladas a uma altura máxima de 100mm em relação ao piso da cabine e ter altura de 1,70 metros.
+4.1.7 Extintor de incêndio
+A cabine terá um extintor de incêndio CO2-6kg ou PQS-Pó Químico Seco 4kg, instalado do lado
+de fora da cabine e junto à porta.
+4.1.8 Placa de advertência
+Será fixado em local visível, no lado externo da porta e na grade de proteção dos transformadores,
+de placa de advertência com os dizeres “PERIGO DE MORTE” e o respectivo símbolo da caveira,
+conforme NBR-14039 e desenho.
+4.1.9 Iluminação da cabine
+A iluminação da cabine será artificial, com luminária(s) à prova de explosão Conforme planta da
+subestação. Também terá uma luminária de emergência com mais de duas horas de autonomia.
+4.1.10 Chave reserva
+Em acima da porta da cabine, do lado externo,será instalado uma caixa metálica com as dimensões
+100mm x 100mm x 50mm, vedada na sua parte frontal com vidro transparente, para a guarda de
+uma chave reserva (emergência)de abertura da porta da cabine.
+4.1.11 Barramentos de média tensão
+Os barramentos de média tensão das cabines serão de vergalhão ou tubo de cobre nu ou alumínio.
+As emendas, derivações e ligações de equipamentos aos barramentos, serão feitas com conectores
+apropriados.
+4.1.12 Sistema de aterramento cabine de transformação
+Será realizado instalação de um anel circundando o perímetro da edificação conforme projeto da
+subastação, atendendo no mínimo o disposto na NBR-1403.Vide desenho técnico.
+Haste de aterramento
+As hastes de aterramento terão o comprimento mínimo de 2,40 metros, sendo de aço revestido de
+cobre ou haste de cobre de diâmetro de 5/8” (16mm); As conexões haste-cabo serão com conexão
+mecânica utilizando conectores ou grampos adequados. Conexões mecânicas embutidas no solo
+serão protegidas contra corrosão, através de caixa de inspeção com diâmetro mínimo de 250mm
+que permita o manuseio de ferramenta.As interligações entre as hastes (malha), devem ser efetuadas
+através de cabo de cobre nu com seção mínima de 50mm2, ao no mínimo 60cm de profundidade.
+Resistência de aterramento
+A resistência máxima de terra permissível é de 10 Ohms em terreno úmido e de 25 Ohms em
+terreno seco, será utilizada 8 hastes de aterramento.
+Aterramento de Equipamentos
+Como se trata de um posto de transformação abrigado em alvenaria, será instalado um anel de
+aterramento de cabo de cobre nu 35mm2, onde são efetuados os aterramentos dos equipamentos,
+ferragens e neutro, sendo estes interligado à malha.
+4.2 Cubículo 1 17
+Partes metálicas
+Todas as partes metálicas não energizadas da cabine, serão interligadas ao anel de aterramento
+indicado no item anterior, através de fio ou cabo de bitola mínima de 25mm² de cobre nu.
+Malha de terra ao anel
+Será feita a ligação da malha de terra ao anel com quatro pontos, com condutores de cobre nu
+35mm2, protegidos por eletroduto de PVC rígido, conforme NBR-15465. Será utilizado uma
+estrutura concretada do pavimento com tela de aço CA 60, com diâmetro de 5mm, espaçamento
+entre fios de 10cm, conforme as normas NBR-7481, NBR-5916 e NBR-7480. A tela de aço será
+interligada ao anel através de rabichos de cabo de cobre nu de 35mm2, em no mínimo 4 pontos,
+distantes um do outro de no máximo 3 metros.
+4.1.13 Aterramento Porta
+O condutor de aterramento da porta (quando metálicas) deve ser de cobre isolado do tipo extra-
+flexível, com seção mínima de 25mm² e conectado por terminais em ambas as extremidades.
+4.2 Cubículo 1
+4.2.1 Terminação interna
+Conforme Norma NBR-9314.
+Especificações Técnicas:
+• Classe de Tensão (kV) 8,7/15 kV
+• Seção Nom. do Cond. do Cabo (mm²) - 35 - 70
+• Ø Mín. e Máx. Sobre a Isolação (mm)14,2 - 22,1
+Suporte individual para fixação de cabos e muflas
+Suporte Modular Para Cabos - Sck 240
+Suporte "L"
+Suporte das muflas e para-raio deve ser aterrado conforme desenho.
+4.2.2 Para-Raio
+Em posto com transformador abrigado (cabine em alvenaria, blindada e cubículo blindado), com
+entrada subterrânea, instalar pára-raios no ponto de tomada do ramal. No interior do posto com
+transformador abrigado, também é será instalado pára-raios junto as muflas de entrada.
+Será instalado Pára-raio involucro polimérico com as seguintes características.
+• Tensão nominal 12 Ur (kVef);
+• Corrente de descarga nominal 10(kA)
+• Máxima Tensão de operação contínua 10,2 (MCOV)
+• H mínimo 80 (mm)
+• Sobretensão Temporária Mínima TOV/1000s 12,3(kVef)
+4.2.3 Isolador pedestal de porcelana
+Isolador pedestal porcelana 15kV Para fixação de vergalhão redondo 3/8"e 5/8"
+4.2.4 Suporte para fixação de isolares
+Suporte para fixação de isoladores pedestal em alvenaria. Uso interno, suporte tipo U com pintura
+epóxi 80 micras.
+18 Capítulo 4. CABINE
+4.2.5 Fusíveis HH
+Conforme GED 119 a proteção será dimensionada conforme a concessionária.
+4.2.6 Vergalhão
+Conforme cálculo de demanda adotaremos o vergalhão com capacidade de até 1300 conforme Tab
+14 Ged 119:
+Cobre IPSØ5,16 mm ou kg/mØ0,187"mm e tubo Cobre IPSØ1/4mm ou kg/mØ0,680".
+- IPS 1/4 : diâmetro externo de 13,7mm, seção útil de 76,5mm2 e parede de 2,10mm
+4.2.7 Condutor
+O condutor reserva deverá ser mantido energizado, devendo ser instalada placa de advertência na
+mufla de entrada na cabine informando sua condição de cabo energizado. Em caso de utilização
+de cabo reserva energizado, deverá ser instalada placa indicando a condição do mesmo, com os
+dizeres: “PERIGO CABO ENERGIZADO”
+4.3 Cubículo 2
+4.3.1 Sistema de proteção CPFL
+Conforme GED 119 a proteção será dimensionada conforme a concessionária.
+4.4 Cubículo 3 e cubículo 4
+4.4.1 Transformador 1 - 300kVA - Transformador 2 - 300kVA
+O transformador abaixador foi dimensionado conforme descrição do GED 119, baseado no cál-
+culo de demanda das unidades consumidoras. Será do tipo a Seco e de 300kV A abrigado, em
+especificação da NBR NBR 5356-11.
+Características Elétricas
+• Tensão Primaria 13.8kV Triangulo
+• Tensão Secundária 0.38kV Estrela
+• Frequência 60Hz
+• Comutação CST
+Características construtivas
+• Grau de proteção : IP-00
+• Classe do transformador : E2-C1-F1
+• Material dos condutores AT/BT : Al/A
+Acessórios
+• Monitor de temperatura com indicador
+• Sensor de temperatura
+• Sistema de comutação a vazio
+• Olhais para tração
+• Olhais para suspensão
+• Placa de identificação (alumínio)
+• Rodas
+• Base de apoio
+• Conector de aterramento
+4.4 Cubículo 3 e cubículo 4 19
+Fornecedor WEG
+Código do produto: 14908998 Os transformadores serão adquiridos pelos empreendedores cadas-
+trados no documento CPFL nº 16974.
+Terminal
+Será utilizado terminais tipo “ilhós” devidamente clipados (prensados).
+4.4.2 Condutor de saída do trafo
+Os cabos serão singelos de cobre, isolados para 0,6/1kV , com isolação de polietileno reticulado
+(XLPE) ou borracha etileno propileno (EPR) ou cloreto de polivinila (PVC especial) dotados de
+cobertura de PVC, dimensionados conforme tabela 11 GED 119 (item 7.1.2.2).
+Nota: Exclusivamente nas distribuidoras RGE e RGE Sul somente serão aceitos condutores de
+encordoamento classe 2, conforme NBR-NM-280.
+Cálculo de queda de tensão
+CIRCUITO: QD - U1 (Quadro: QD - U1)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 511798.00V .A Demanda= 100%
+Carga utilizada= 511798.00 V .A Num.Circuitos Agrupados= 2 Fator de correção= 0.90 Corrente de
+Projeto= 775.45 A
+Corrente corrigida= 861.61 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.EPR ou XLPE (E)Bitola = 3x95mm2
+Cap.Corrente da bitola = 3x298.00A
+Critério: Queda de tensão
+Limite de queda de tensão= 2.00% Comprimento da fiação= 8.25m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 3x16 mm2 Queda de tensão da bitola = 2.70 V/A.km
+Critério: Bitola Mínima
+Utilização do circuito: Caixa de Distribuição Bitola = 3x2.5 mm2
+BITOLA UTILIZADA = 3x95 mm2
+CIRCUITO: QD - U2 (Quadro: QD - U2)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 367884.00V .A Demanda= 100%
+Carga utilizada= 367884.00V .A Num.Circuitos Agrupados= 2 Fator de correção= 0.90 Corrente de
+Projeto= 557.40 A Corrente corrigida= 619.33 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.EPR ou XLPE (E) Bitola = 3x70mm2
+Cap.Corrente da bitola = 3x246.00A
+Critério: Queda de tensão
+Limite de queda de tensão= 2.00% Comprimento da fiação= 8.26m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 3x10 mm2 Queda de tensão da bitola = 4.20 V/A.km
+Critério: Bitola Mínima
+Utilização do circuito: Caixa de Distribuição Bitola = 3x2.5 mm2
+BITOLA UTILIZADA = 3x95 mm2
+20 Capítulo 4. CABINE
+4.5 Caixa de distribuição
+Serão utilizadas duas caixas do tipo U de distribuição, cada caixa contem o espaço para seis
+disjuntores onde sairá a alimentação para os quadros de medição.
+A caixa de distribuição estará localizada próximo ao ponto de entrega ou seja, internamente á
+cabine de transformação da CPFL, será instalada dentro da cabine do transformador e embutida na
+alvenaria, alimentada pelos transformadores de 300KV A.
+Será instalado ao lado o DPS para proteção de surto, vide desenho para detalhes.
+4.5.1 Leitos
+Os leitos serão utilizados para acomodar os eletrodutos e os cabos, estes forma dimensionados
+para atender a disposição da quantidade de cabos contidas nelas conforme, desenho do projeto
+atendendo a ocupação máxima de 40%.
+4.5.2 Aterramento caixa distribuição
+A caixa de distribuição do posto de transformação será aterrada à malha de aterramento do posto.
+Será executado o aterramento através de malha constituída de cabo de cobre nu, sem emendas, de
+no mínimo 50mm² e eletrodo(s) de terra, a malha será conectada ao neutro do barramento com
+condutor de cobre nu de 35mm ², e o valor da resistência de aterramento não deve exceder a 25
+Ohms.O aterramento dos quadros/caixas será interligado ao barramento de equipotencialização
+principal (BEP) do sistema de aterramento do prédio/instalação, configurando um sistema PEN,
+conforme NBR-5410. Todas as caixas, tampas ou portas metálicas, bem como elementos metálicos
+condutores, serão aterradas ao neutro por condutor de cobre de seção mínima 10mm².A barra de
+neutro do interior da caixa de distribuição será conectada com o eletrodo de aterramento da caixa.
+4.5.3 Barramentos
+Os barramentos de fase devem ser identificados, desde o ponto de entrega, nas extremidades, até o
+barramento do quadro de medidores, por cores distintas.
+• Fase “A” – cor vermelha (MUNSELL 5R-4/14)
+• Fase “B” – cor azul escuro (azul Royal) (MUNSELL 2,5PB-4/10)
+• Fase “C” – cor branca (MUNSELL N9,5)
+• Os barramentos serão identificados com faixas de tinta a óleo ou esmalte, e os cabos através
+de sua própria cobertura ou fita. O neutro, quando em cabo deverá ter sua cobertura/isolação
+(não sendo permitido enfitamento) na cor azul claro e em barramento deverá ser identificado
+através de fita, tinta a óleo ou esmalte na cor azul claro.
+• O afastamento entre os barramentos devem ser de no mínimo 150mm.
+4.5.4 Eletrodutos
+Será utilizado eletroduto sobre leito obedecendo a capacidade máxima de ocupação de 40%,
+considerando-se apenas um circuito completo (3 fases + neutro) por eletroduto/tubo, conforme
+memorial de calculo e desenho do projeto.
+4.5.5 Condutores de baixa tensão
+Os cabos serão singelos de cobre, isolados para 0,6/1kV , com isolação de polietileno reticulado
+(XLPE) ou borracha etileno propileno (EPR), dimensionados conforme tabela 11 GED 119, com
+encordoamento classe 2.
+4.5 Caixa de distribuição 21
+4.5.6 Disjuntores Caixa de Distribuição
+Os disjuntores internos das caixas de distribuição tipo U que são alimentados do transformador de
+300KV A, terão sua capacidade de interrupção de 20kA.
+
+5. QUADRO DE MEDIDORES
+Os quadros de medidores serão instalados a cada dois andares, em arranjo de policarbonato sendo
+um total de 10 dez arranjos de totalizando 18 medidores em cada, instalados nos pavimentos
+6,8,10,12,14,16,18,20,22,24. A Administração será dividida em dois quadros de medição do tipo H
+instalados no subsolo. Sendo que ADM 1 a medição será direta, já para ADM2 será com medição
+indireta.
+Conforme Desenho técnico.
+5.1 Disjuntor geral arranjo medidores
+No arranjo dos quadro de medidores, deve ser instalado antes do barramento do mesmo, um
+disjuntor termomagnético, tensão de isolamento nominal mínima de 380V , de corrente nominal
+maior ou igual à demanda do quadro de medidores e menor ou igual à capacidade de condução de
+corrente dos condutores, conforme NBR-5410. Memorial de cálculo.
+A proteção geral para cada unidade consumidora, será localizada depois do medidor por
+disjuntores termomagnéticos unipolares, bipolares e tripolares.
+5.2 Barramentos dos medidores
+Será utilizado os barramentos de cobre de até 200A de 25,4mm x 6,4mm ou 1” x 1/4”, oriundo do
+ramal de entrada para todos os condutores. Conforme tabela 12 do GED 119.
+As portas do compartimento do barramento devem ter dobradiças e dispositivos para lacre,
+conforme desenho 23, não sendo permitido o uso de tampas. Somente é permitido o uso de tampas
+para o caso de montagens com caixas em policarbonato.
+Nas portas do compartimento do barramento devem ser pintados os dizeres “USO EXCLUSIVO
+DA CPFL”. Exceção se faz somente para as caixas em policarbonato, para as quais pode-se aplicar
+adesivos.
+24 Capítulo 5. QUADRO DE MEDIDORES
+5.3 Disjuntores das unidades consumidoras
+Os disjuntores Gerais de baixa tensão está dimensionado conforme as correntes nominais padroni-
+zadas conforme tabela 12 GED 119 e com capacidade de interrupção miníma de 20KA. A proteção
+individual para ligações monofásicas, bifásicas e trifásicas, deve ser feita respectivamente, por
+disjuntores termomagnéticos unipolares, bipolares e tripolares, instalados após os medidores (item
+11.2 GED 119).
+Antes do barramento de cada quadro de medidores ou montagem com caixas em policarbonato,
+deve ser instalado um disjuntor tripolar para manobra e proteção, dimensionado conforme tabela 12,
+e estar alojado num compartimento com dispositivo para lacre. A manopla/alavanca de acionamento
+desse disjuntor deve ser acessível, sem a violação deste lacre.
+5.4 Sobretensão Transitória (Surtos) - DPS
+Será instalado uma caixa para o dispositivo de proteção contra surtos ao lado da caixa de distribuição,
+contendo um disjuntor termomagnético 32A, com alavanca acessível. A caixa apresentará viseira
+para identificação do estado de operação do dispositivo de proteção contra surtos. Abaixo da caixa
+será instalado o barramento de equipotencialização principal (BEP).
+5.4.1 Sobretensão Transitória (Surtos) - DPS
+A caixa para instalação do dispositivo de proteção contra surtos, deve possuir dispositivos para
+lacres. Deve ser instalado um dispositivo para manobra e proteção contra sobrecorrente, conforme
+NBR-5410, sendo que a alavanca de acionamento desse dispositivo deve ser acessível, sem a
+violação deste lacre. A caixa também deverá apresentar viseira que possibilite a identificação do
+estado de operação do dispositivo de proteção contra surtos. Abaixo desta caixa deve ser instalado
+o barramento de equipotencialização principal (BEP). A caixa deverá ser confeccionada em aço
+carbono de espessura 16MSG (1,52mm) devendo a mesma receber tratamento anti-corrosivo
+e pintura à pó por sistema eletrostático, ou resina poliéster reforçada com fibra de vidro ou
+policarbonato (ambos com 3mm de espessura mínima). As dimensões mínimas exigíveis são:
+500mm de altura, 280mm de largura e 240mm de profundidade. Nota: No caso de caixas em
+policarbonato, poderão ser utilizadas as caixas padronizadas no documento CPFL n º 14586, de
+fabricantes cadastrados no documento CPFL nº 3412
+5.5 Aterramento quadro de medidores
+Junto ao quadro de medidores, quando alimentado diretamente pela rede secundária, deve ser
+executado o aterramento através de malha constituída de cabo de cobre nu, sem emendas, de
+no mínimo 50mm² e eletrodo(s) de terra, conforme desenho (aterramento caixa de medidores).
+devendo ser instalada uma barra de aterramento (barra neutro) no interior da caixa.
+Nesta barra de aterramento deverá ser interligado o neutro, sendo que este por sua vez se
+interligará com os quadros de medidores e com o eletrodo de aterramento da caixa. A malha deve
+ser conectada ao neutro do barramento com condutor de cobre nu de 35mm², e o valor da resistência
+de aterramento não deve exceder a 25 Ohms, sob quaisquer condições.
+O aterramento dos quadros/caixas deve ser interligado ao barramento de equipotencialização
+principal (BEP) do sistema de aterramento do prédio/instalação, configurando um sistema PEN,
+conforme NBR-5410.
+5.6 Condutores medidores
+Os condutores e inclusive os do trecho entre a saída do medidor até a proteção do cliente devem
+obrigatoriamente ser de forma aparente – não deve ser por trás do quadro. Os condutores de
+5.6 Condutores medidores 25
+interligação seguem a respectiva categoria da unidade consumidora a que se destina interligar
+conforme o desenho unifilar e trifilar deste projeto.
+Os condutores de ligação do barramento às unidades consumidoras devem ter identificação
+através de cinta plástica com etiqueta de identificação durável, com o número do apartamento e
+faseamento. Também deve ser fixada plaqueta em alumínio, de identificação do número dos aparta-
+mentos, junto aos espaços reservados aos respectivos medidores. Exclusivamente nas distribuidoras
+RGE somente serão aceitos condutores de encordoamento classe 2, conforme NBR-NM-280.
+5.6.1 Cálculo de queda de tensão Medidores
+Segue abaixo o calculo da queda de tensão referente aos 10 quadros de medição localizados nos
+andares: 6,8,10,12,14,16,18,20,22,24 e a administração que está localizado no subsolo.
+No memorial de cálculo foi realizado a análise de dois cenários analisando os fatores: altura
+do edifício, fator de agrupamento, fator de temperatura. Primeiro adotando 10 centros de medição
+localizados nos pavimentos do edifício e o segundo adotando um centro de medição no térreo,
+através do cálculo de queda de tensão verificamos que a melhor alternativa é instalar os medidores
+mais próximo das unidades consumidoras nos pavimentos, por se tratar de um prédio alto, a queda
+de tensão no segundo caso é elevada, não atendendo os critérios da NBR 5410 sobre queda de tensão.
+Salientamos que o prédio terá acesso 24 horas o que atender o quesito de fácil acesso aos centros
+de medição. Para manter as caraterísticas categoria A4 das entrada de medição dos apartamentos
+segundo GED 13 e evitar a queda de tensão, adotamos os quadros nos pavimentos.Abaixo segue o
+cálculo de queda de tensão para o projeto.Vide resumido na tabela memorial de cálculo
+CIRCUITO: SUBSOLO ADM-01 (Quadro: SUBSOLO ADM-01)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 51943.00V .A Demanda= 100%
+Carga utilizada= 51943.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 78.70 A Corrente corrigida= 78.70 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 16mm2 Cap.Corrente
+da bitola = 80.00A
+Critério: Queda de tensão
+Limite de queda de tensão= 3.00% Comprimento da fiação= 44.00m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 16 mm2 Queda de tensão da bitola = 2.70 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 35 mm²
+PROTEÇÃO = 3x100A
+CIRCUITO: QM 6º (Quadro: QM 6º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+26 Capítulo 5. QUADRO DE MEDIDORES
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 50 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+CIRCUITO: QM 8º (Quadro: QM 8º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 50 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+CIRCUITO: QM 10º (Quadro: QM 10º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 50 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+CIRCUITO: QM 12º (Quadro: QM 12º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+5.6 Condutores medidores 27
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 50 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+CIRCUITO: QM 14º (Quadro: QM 14º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 50 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+CIRCUITO: QM 16º (Quadro: QM 16º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 50 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+CIRCUITO: QM 18º (Quadro: QM 18º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+28 Capítulo 5. QUADRO DE MEDIDORES
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 50 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+CIRCUITO: QM 20º (Quadro: QM 20º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 50 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+CIRCUITO: QM 22º (Quadro: QM 22º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 70 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+CIRCUITO: QM 24º (Quadro: QM 24º)
+Fase(s)= 3 ddp= 660V Tensão fase-neutro= 220V Carga Total= 91971.00V .A Demanda= 100%
+Carga utilizada= 91971.00V .A Num.Circuitos Agrupados= 1 Fator de correção= 1.00 Corrente de
+Projeto= 139.35 A Corrente corrigida= 139.35 A
+Critério: Capacidade de Corrente
+Fiação/Maneira de instalar: Fios/Cabos Tri/Tetrapolares isol.PVC (E) Bitola = 50mm2 Cap.Corrente
+da bitola = 153.00A
+5.7 Medição Administrativo 29
+Critério: Queda de tensão
+imite de queda de tensão= 3.00% Comprimento da fiação= 50.40m Tipo de instalação/fiação:
+Eletroduto/Calha magnético FP=1.00 Bitola = 35 mm2 Queda de tensão da bitola = 1.25 V/A.km
+Bitola Mínima
+Utilização do circuito: Caixa de Medição Bitola = 2.5 mm2
+BITOLA UTILIZADA = 70 mm²- Cabos Unipolares - 0,6/1kV - EPR ou XLPE
+PROTEÇÃO = 3x150A
+5.7 Medição Administrativo
+A administração será separada em duas medições, conforme desenho unifilar vide detalhes no
+desenho.
+5.7.1 Disjuntor da administração 1
+Após a medição da administração, deve ser instalado um disjuntor geral para a proteção das cargas
+da administração conforme memorial de cálculo de demanda e desenho técnico.
+5.7.2 Chave secionadora administração 2
+Na medição da administração, deve ser instalada uma chave INTERRUPTOR/SECCIONADOR
+de acionamento sob carga apenas ADM2.
+
+6. SISTEMA DE EMERGÊNCIA
+6.1 Sistema de prevenção e combate a incêndio
+O fornecimento ao sistema de proteção contra incêndio será incluído a medição do administrativo
+alimentado através de uma chave instalada tripolar blindada de abertura com carga, sem dispositivo
+de proteção, que atenda à NBR-IEC-60947 (partes 1 e 3). O sistema não ultrapassa 75kW e será
+exclusiva e independente da medição da administração conforme diagrama da Figura6.1.
+Figura 6.1: Sistema de incêndio.
+A carga instalada do sistema de prevenção e combate a incêndio não esta adicionada à do
+prédio, para efeito de determinação da sua forma de ligação. A demanda de prevenção e combate a
+incêndio ligado em baixa tensão não é adicionada à demanda calculada do prédio , para efeito
+de dimensionamento do transformador e do circuito secundário até o quadro de medidores, desde
+que essa demanda não ultrapasse a 30% da demanda calculada do edifício. O circuito do sistema
+de proteção contra incêndio, da mesma forma que as demais unidades consumidoras com medição
+individual, não esta interligado com outros circuitos.
+32 Capítulo 6. SISTEMA DE EMERGÊNCIA
+6.2 Partida de motores
+No memorial de cálculo da carga instalada deverá ser indicada a finalidade de cada motor e, tendo
+como base a placa de identificação do fabricante do motor, devem ser relacionados os seguintes
+dados: quantidade, número de fases, potência, corrente de partida, bem como o tipo de dispositivo
+de partida utilizado.
+7. GERADOR
+7.1 Gerador
+7.1.1 Descrição
+O gerador irá alimentar o circuito de dois elevadores, de 15kV A cada, somando 30kV A, mais
+sistema de iluminação conforme projeto elétrico.
+• Marca WEG - Modelo Vertex 60
+• Potencia 60kV A;
+• Peso 850kg;
+• Combustível Etanol;
+• Tanque 150L integrado;
+• Sistema de intertravamento incorporado.
+7.1.2 Local de instalação
+Será instalado próximo aos medidor da administração localizado no pavimento subsolo conforme
+planta.
+7.1.3 Autonomia
+O tanque tem capacidade de 150 litros e o consumo de é de 0,6 litros por kW. No caso do gerador
+de 60 kV A a potência máxima em kW é de 48 kW. Considerando que a carga seja de 48 kW
+continuamente o consumo será de 0,6 x 48 => 28,8 litros por hora. O que dá uma autonomia de
+150/28,8 de 5,2 horas.
+7.2 Chave reversível de acionamento manual ou elétrico
+Será instalado uma chave reversível de acionamento manual ou elétrico, após o dispositivo de
+proteção geral, com intertravamento mecânico, separando os circuitos alimentadores do sistema da
+RGE do gerador particular, este estará impossibilitado de realizar o paralelismo entre a geração
+particular e o sistema da CPFL.
+
+8. SISTEMA DE ATERRAMENTO EDIFICAÇÃO
+8.1 Sistema de aterramento para edificação
+8.1.1 Tipo do aterramento TNC
+O condutor de Proteção PE chega somente até o quadro de distribuição interna do cliente, o
+barramento de proteção deve ser interligado com o barramento de neutro (Sistema PEN conforme
+NBR 5410). Esquema TN-C, no qual as funções de neutro e de proteção são combinadas em um
+único condutor, na totalidade do esquema (PEN). O condutor de proteção PE, destinado a proteção
+da instalação interna do cliente, pode ser interligado à haste de aterramento da entrada consumidora,
+no ponto de conexão neutro / terra, no interior da caixa de proteção (Sistema PE conforme NBR
+5410).
+8.1.2 Haste de aterramento
+Será utilizado 5 hastes hastes de aterramento devem ter comprimento mínimo de 2,40 metros,
+utilizando haste de aço revestido de cobre ou haste de cobre de diâmetro de 5/8” (16mm) para
+garantir o mínimo de 25ohms.
+8.1.3 Conexões nas hastes
+As conexões haste-cabo devem ser feitas com conexão mecânica (conectores ou grampos adequados)
+protegido por três camadas de fitas de auto fusão e duas de fita isolante. Utilizar caixa de inspeção
+com diâmetro mínimo de 250mm que permita o manuseio de ferramenta.
+8.1.4 O condutor malha de aterramento
+Adota-se o condutor de 50mm2 na malha de aterramento.
+8.1.5 Barramento de Equipotencialização Principal (BEP/LEP)
+O Barramento de Equipotencialização Principal (BEP/LEP) tem o objetivo de possibilitar a in-
+terligação de todos os elementos da edificação que possam ser incluídos na equipotencialização
+principal. Item 3.3.2 da norma ABNT NBR 5410:2014
+
+9. SISTEMA FOTOVOLTAICO DE MICROGERAÇÃO DISTRIBUÍDA
+
+9.1 Descrição do sistema fotovoltaico
+
+9.1.1 Generalidades
+
+O sistema de geração fotovoltaica distribuída será instalado na unidade consumidora "Station",
+localizada na Rua Dr. Vergueiro, s/nº - Vila Rodrigues, Passo Fundo/RS, CEP 99070-170, integrante
+da entrada de serviço deste memorial, com conexão à rede de distribuição da RGE Sul (Grupo CPFL
+Energia), nos termos da Norma Técnica CPFL nº 15303 (conexão de micro e minigeração distribuída),
+da Norma Técnica CPFL nº GED 119, da REN ANEEL nº 1.000/2021 e demais normas aplicáveis.
+
+O sistema proposto, com potência instalada de 104,78 kWp (minigeração distribuída), é composto
+por equipamentos Grupo Intelbras, conforme proposta comercial nº PROJ26071574983, com as
+características apresentadas nesta seção.
+
+9.1.2 Módulos fotovoltaicos
+
+- 169 (cento e sessenta e nove) módulos fotovoltaicos monocristalinos Intelbras, modelo
+  EMSS-620B N-Type (Half Cell / Bifacial / N-Type), potência unitária de 620 Wp, totalizando
+  104,78 kWp de potência instalada de geração;
+
+9.1.3 Inversores
+
+- 02 (dois) inversores solares trifásicos On Grid Intelbras, modelos IONS-25K T4 AFCI (potência
+  máxima de saída 25 kVA @ 380 V, 60 Hz, potência máxima de entrada 37,5 kWp, 3 MPPT x 2 strings)
+  e IONS-50K T4 AFCI (potência máxima de saída 50 kVA @ 380 V, 60 Hz, potência máxima de entrada
+  75 kWp, 4 MPPT x 2 strings), com topologia sem transformador, função AFCI (detecção e interrupção
+  de arco elétrico em série), DPS Tipo I + II (CC) e Tipo II (CA), monitoramento de corrente da
+  string fotovoltaica, grau de proteção IP66 e anticorrosão C5, conformidade com NBR 16150,
+  Portaria INMETRO nº 140/2022, IEC 62109-1/2, IEC 62116, IEC 61000-6-3 e IEC 61727.
+
+9.1.4 Estrutura de fixação
+
+A fixação dos módulos será realizada sobre mini-trilho (Solar Group), com grampos finais e
+intermediários, parafusos brocantes e fita EPDM, conforme detalhamento das pranchas do projeto.
+
+9.1.5 Cabos e conectores
+
+- Cabos solares 4,0 mm² (vermelho e preto, 600 m cada) para os circuitos CC;
+- Cabo solar 6,0 mm² (verde claro, 100 m) para o aterramento funcional;
+- conectores MC4 compatíveis (20 pares).
+
+9.1.6 Monitoramento
+
+Acompanhamento da geração por meio da plataforma Solar Plus (App/Web), com datalogger integrado
+de comunicação sem fio (WLAN) no(s) inversor(es).
+
+9.1.7 Desempenho energético
+
+O sistema possui geração anual estimada de aproximadamente 144.600 kWh (referência do
+fornecedor/revenda integradora), destinada prioritariamente ao autoconsumo da unidade acessante
+e, quando excedente, ao Sistema de Compensação de Energia Elétrica (SCEE), nas condições da REN
+ANEEL nº 1.000/2021 e da concessionária, mediante a aprovação prévia do Orçamento de Conexão.
+Garantias: módulos com 15 anos de produto e 30 anos de desempenho (mínimo de 87,4% do
+desempenho nominal ao final do prazo) e inversores com 10 anos de garantia.
+
+Os detalhamentos técnicos (arranjo físico dos módulos, estruturas de montagem, dimensionamento
+dos circuitos CC e CA, proteções e aterramento do sistema, modelo de conexão e diagrama umifilar)
+estão apresentados nas pranchas do projeto executivo e nos itens que se seguem neste memorial.
+
+9.2 Módulos fotovoltaicos - Características técnicas
+
+9.2.1 Datasheet técnico
+
+| Característica | Valor |
+| Fabricante / Modelo | Intelbras / EMSS-620B NTYPE |
+| Tecnologia | Monocristalino, Half Cell, Bifacial, N-Type |
+| Potência máxima (STC) | 620 Wp (tolerância 0 ~ +3%) |
+| Tensão de máxima potência (Vmp) | 41,03 V |
+| Corrente de máxima potência (Imp) | 15,12 A |
+| Tensão de circuito aberto (Voc) | 49,38 V |
+| Corrente de curto-circuito (Isc) | 15,98 A |
+| Eficiência do módulo | 22,95% |
+| Potência máxima (NMOT) | 469 W |
+| Tensão/Corrente máx. (NMOT) | 38,55 V / 12,17 A |
+| Tensão de circuito aberto (NMOT) | 46,94 V |
+| Corrente de curto-circuito (NMOT) | 12,95 A |
+| Coeficiente de temperatura (Pmax) | -0,29 %/°C |
+| Coeficiente de temperatura (Voc) | -0,26 %/°C |
+| Coeficiente de temperatura (Isc) | +0,045 %/°C |
+| Temperatura nominal de operação (NMOT) | 45 ± 2 °C |
+| Temperatura de operação | -40 °C ~ +85 °C |
+| Tensão máxima do sistema | 1.500 Vcc |
+| Tipo de célula | N-Type - 132 células (6x22) |
+| Dimensões do módulo | 2.382 x 1.134 x 30 mm |
+| Peso | 32,50 kg |
+| Cabo de saída | 1.400 mm, seção 4,0 mm² |
+| Conector | Compatível com MC4 |
+| Caixa de junção | IP68, 3 diodos bypass |
+| Carga de vento/neve (frontal) | 5.400 Pa |
+| Carga de vento (traseira) | 2.400 Pa |
+| Certificação INMETRO | Registro 002637/2026 |
+| Garantia | 15 anos de produto + 30 anos de desempenho |
+
+9.3 Inversores - Características técnicas
+
+9.3.1 Aspectos gerais
+
+Inversores solares trifásicos On Grid, sem transformador, fabricante Intelbras, família IONS T4
+com AFCI (detecção e interrupção de arco elétrico em série) e classe de proteção IP66/anticorrosão
+C5, com as especificações a seguir.
+
+9.3.2 Especificações da entrada e saída
+
+| Característica | IONS-25K T4 AFCI | IONS-50K T4 AFCI |
+| Potência de saída CA nominal | 25 kVA @ 40 °C | 50 kVA @ 40 °C |
+| Potência máx. de saída CA | 27,5 kVA | 55 kVA |
+| Potência máx. de entrada CC | 37,5 kWp | 75 kWp |
+| Tensão máx. de entrada (Vcc) | 1.100 V | 1.100 V |
+| Tensão de operação/inicialização | 160/180 V | 160/200 V |
+| Faixa de tensão MPPT | 160 - 1.000 V | 160 - 1.000 V |
+| Faixa MPPT p/ potência nominal | 400 - 800 V | 500 - 800 V |
+| Número de MPPTs / strings p/ MPPT | 3 / 2 | 4 / 2 |
+| Corrente máx. de entrada | 90 A (3 x 30 A) | 120 A (4 x 30 A) |
+| Corrente máx. de curto-circuito | 120 A (3 x 40 A) | 160 A (4 x 40 A) |
+| Corrente nominal de saída CA | 36,2 A | 72,5 A |
+| Tensão nominal de saída CA | 220/380 V | 220/380 V |
+| Frequência nominal | 60 Hz (55-65 Hz) | 60 Hz (55-65 Hz) |
+| Conexão com a rede | Trifásica 3F/N/PE | Trifásica 3F/N/PE |
+| Eficiência máxima | 98,4% | 98,5% |
+| Grau de proteção | IP66 / C5 | IP66 / C5 |
+| Monitoramento | Solar Plus (App/Web) + DTM Wi-Fi | Solar Plus (App/Web) + DTM Wi-Fi |
+| Garantia | 10 anos | 10 anos |
+
+9.3.3 Proteções incorporadas
+
+|Proteção incorporada | IONS-25K T4 AFCI | IONS-50K T4 AFCI |
+| AFCI - arco elétrico em série | Sim | Sim |
+| DPS Tipo I + II (CC) / Tipo II (CA) | Sim | Sim |
+| Monitoramento de rede / anti-ilhamento | Sim | Sim |
+| Monitoramento da corrente da string | Sim | Sim |
+| Chave CC interna | Sim | Sim |
+| Proteção CC reversa | Sim | Sim |
+| Proteção de curto-circuito CA | Sim | Sim |
+| Classe/proteção | II (CC) / III (CA) | II (CC) / III (CA) |
+
+9.4 Divisão dos arranjos fotovoltaicos (strings) e tensões de operação
+
+9.4.1 Distribuição dos strings por inversor
+
+A matriz fotovoltaica com 169 módulos é distribuída por inversor, conforme tabela abaixo,
+respeitando os limites de tensão, corrente e potência de cada equipamento. Dados calculados
+em condições STC (Irradiância 1.000 W/m², AM 1,5 e T=25 °C):
+
+| Inversor | MPPTs | Total de strings | Módulos por string | Potência por string | Potência no inversor |
+| IONS-25K T4 AFCI | 3 | 6 (2 por MPPT) | 9 | 5.580 Wp | 54 módulos = 33,48 kWp |
+| IONS-50K T4 AFCI | 4 | 8 (2 por MPPT) | 15 (1) | 9.300 Wp | 115 módulos = 71,3 kWp |
+
+(1) No IONS-50K, a string 1 do MPPT 1 será composta por 10 módulos (6.200 Wp), em função do
+arranjo físico dos módulos; as demais 7 strings terão 15 módulos cada.
+
+Verificação da quantidade máxima de módulos conforme a potência de cada inversor: no IONS-25K,
+as 6 strings com 9 módulos totalizam 33,48 kWp, dentro da potência máxima de entrada de 37,5 kWp,
+com 11,16 kWp por MPPT; no IONS-50K, os 115 módulos totalizam 71,3 kWp, dentro da potência máxima
+de entrada de 75 kWp.
+
+9.4.2 Tensões e correntes dos arranjos
+
+| Tensão das strings | IONS-25K (9 módulos) | IONS-50K (15 módulos) | IONS-50K (10 módulos) |
+| Tensão de operação (Vmp) | 369,3 V | 615,5 V | 410,3 V |
+| Tensão de circuito aberto (Voc) | 444,4 V | 740,7 V | 493,8 V |
+| Corrente de operação (Imp) | 15,12 A | 15,12 A | 15,12 A |
+| Corrente de curto (Isc) | 15,98 A | 15,98 A | 15,98 A |
+
+As tensões de operação das strings encontram-se dentro da faixa de ajuste dos MPPTs dos inversores
+(160 a 1.000 V): a string com 15 módulos opera em 615,5 V, dentro da faixa de máxima eficiência
+(500 a 800 V para o IONS-50K); a string com 9 módulos opera em 369,3 V, dentro da faixa de
+operação do MPPT do IONS-25K; e a string com 10 módulos opera em 410,3 V. Verificada a condição
+de temperatura mínima da região (coeficiente de temperatura do Voc de -0,26 %/°C), a tensão de
+circuito aberto a frio (a -5 °C) atinge no máximo 798,5 V (string de 15 módulos), permanecendo
+com margem de segurança abaixo do limite máximo de entrada de 1.100 V dos inversores.
+
+
+9.5 Aprovação da conexão e inversão do fluxo de potência
+
+A conexão do sistema de minigeração distribuída previsto neste projeto está condicionada à
+análise e à aprovação prévia da CPFL (distribuidora), por meio dos estudos técnicos e do
+Orçamento de Conexão, nos termos da REN nº 1.000/2021 da ANEEL e da Norma Técnica CPFL
+nº 15303, v. 13.0 (publicada em 22/12/2025). Dessa forma, a potência instalada
+apresentada neste memorial somente poderá ser efetivada em sua plena capacidade após a
+aprovação da CPFL, observados os limites que vierem a ser estabelecidos no Orçamento de
+Conexão (potência de conexão aprovada e restrições de injeção aplicáveis).
+
+No âmbito dos estudos de conexão, a CPFL avaliará a ocorrência de inversão do fluxo de
+potência no posto de transformação da distribuidora que atende a unidade consumidora ou no
+disjuntor do alimentador, conforme o § 1º do art. 73 da REN nº 1.000/2021. Na hipótese de
+a conexão na potência pretendida implicar inversão do fluxo, a CPFL disponibilizará no
+Orçamento de Conexão a análise e a demonstração da inversão, incluindo a capacidade máxima
+de conexão e de escoamento sem inversão de fluxo, bem como a análise das opções
+consideradas viáveis e a de menor custo global, com as responsabilidades de cada parte
+(item 6.15.1 da Norma Técnica nº 15303). Dentre as opções a serem oferecidas, o consumidor
+poderá optar, conforme os incisos I a V do § 1º do art. 73 da REN nº 1.000/2021:
+
+I – reconfiguração dos circuitos e remanejamento da carga;
+II – definição de outro circuito elétrico para conexão da geração distribuída;
+III – conexão em nível de tensão superior ao disposto no inciso I do caput do art. 23;
+IV – redução da potência injetável de forma permanente; e
+V – redução da potência injetável em dias e horários pré-estabelecidos ou de forma
+     dinâmica.
+
+As opções I a III, quando consideradas viáveis, dependem de adequações no sistema de
+distribuição e seguem as regras de custeio e de participação financeira da REN nº 1.000/2021,
+ficando a conexão na potência pretendida condicionada à implementação das obras correspondentes.
+As opções IV e V (Limite de Potência Injetável – LPI) dependem exclusivamente do consumidor,
+que deverá implementar o Sistema de Controle de Redução da Potência Injetável (SCRPI), com o
+LPI definido no Orçamento de Conexão e formalizado em contrato (art. 83, § 9º da REN nº 1.000/2021),
+atendendo aos requisitos mínimos do Anexo I da Norma Técnica CPFL nº 15303, com apresentação da
+Declaração de Conformidade preenchida e assinada, certificados/manuais/datasheets do SCRPI,
+Anexo A do Orçamento de Conexão indicando o inciso optado, e ART do responsável técnico com
+responsabilização pelo estudo da aplicação do SCRPI (item 6.8.8 da referida norma).
+
+Caminho Zero Grid (sem exportação de energia): na modalidade em que o sistema não injete
+energia na rede de distribuição, a análise de inversão do fluxo fica afastada, por aplicação
+da art. 73-A da REN nº 1.000/2021 (incluída pela REN nº 1.098/2024, de 23/07/2024). Nesse caso:
+(i) o sistema deve atender aos requisitos mínimos do Anexo I da Norma Técnica CPFL nº 15303;
+(ii) é obrigatória a aprovação da CPFL por meio do Orçamento de Conexão; (iii) em hipótese
+alguma poderá haver exportação de energia na rede da distribuidora; (iv) no ambiente de
+contratação regulada (ACR), a unidade consumidora participa do SCEE apenas como beneficiária,
+sem geração de créditos; e (v) a conexão em baixa tensão (potência instalada até 75 kW) ou em
+média tensão será solicitada pelo serviço específico no site de Projetos Particulares, com
+apresentação do termo de Declaração de Conformidade. Para microgeração que se enquadre nos
+critérios de gratuidade e na modalidade autoconsumo local, com potência instalada de geração
+igual ou inferior a 7,5 kW (denominada "Fast Track"), aplica-se o disposto no art. 73-A,
+mediante aceite das condições do § 2º do referido artigo no formulário do Anexo E; os
+consumidores que utilizam SCRPI não podem optar por essa modalidade.
+
+A nível de qualquer improcedência, destaca-se que a não observância das limitações impostas,
+ainda que por eventual mau funcionamento dos dispositivos instalados pelo consumidor, implica
+conexão à revelia, devendo a distribuidora suspender imediatamente o fornecimento de energia
+(art. 353) e proceder a recuperação do consumo não faturado (art. 655-F, ambos da REN nº 1.000/2021).
+
+9.6 Documentação técnica recomendada - Ligação Nova BT + Microgeração
+
+De acordo com a Norma Técnica CPFL nº 15303, para a "solicitação de ligação nova em baixa
+tensão com sistema de microgeração distribuída", devem ser apresentadas aos projetos, no
+processo de solicitação de conexão, os seguintes documentos:
+
+1) Documento de identificação do consumidor;
+2) Número de registro válido no conselho profissional competente do responsável técnico e
+   ART/TRT do projeto e execução;
+3) Anexo E (Formulário de Solicitação de Orçamento de Conexão para Microgeração e
+   Minigeração Distribuída), devidamente preenchido e assinado;
+4) Anexo F (versão vigente deste documento ou preenchimento no Serviço 60), considerando
+   todos os itens aplicáveis ao projeto;
+5) Diagrama unifilar, de acordo com a potência de geração pretendida para conexão, conforme
+   descrito nos respectivos modelos de formulários do Anexo E;
+6) Certificado(s) do(s) inversor(es)utilizado(s), em arquivo "pdf";
+7) Planta de localização georreferenciada (com os limites da propriedade, Rua de localização,
+   entre Avenidas e referência elétrica chegada ao ponto de conexão);
+8) Documento, com data, que comprove a propriedade e/ou posse do imóvel em que se localizam
+   as instalações do consumidor e demais usuários;
+9) Relação de licenças e autorizações de responsabilidade do consumidor e da distribuidora;
+11) Detalhamento das cargas especiais, que possam provocar perturbações no sistema de
+    distribuição, quando aplicável; e
+12) Declaração para o uso do Sistema de Controle de Redução da Potência Injetável (SCRPI),
+    conforme previsto no Anexo I desta norma técnica, quando aplicável.
+
+Observação: a numeração dos itens acima segue a original do documento da CPFL (não existe o
+item 10 no documento da CPFL).
+
+10. CONSIDERAÇÕES FINAIS
+10.1 DETALHES
+Conforme item 7.2.2 do GED119 encaminhamos para apreciação da CPFL o pedido de estudo de
+viabilidade de projetos particulares para solicitação de alimentação através de entradas subterrâneas
+por meio de poste da concessionária já instalado no local.
+10.2 SERVIÇO DE EXECUÇÃO
+10.3 ASSINATURAS
+Declaro que as informações aqui apresentadas, estão corretas e fazem jus ao que será realizado no
+local.
+Assinatura dos Eng. Responsáveis.
+Responsáveis pelo Projeto:
+Responsáveis pela Execução:

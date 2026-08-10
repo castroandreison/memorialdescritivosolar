@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MEMORIAL DESCRITIVO &mdash; ENERGIA SOLAR</title>
+<style>
+:root{
+  --bg:#07090d; --panel:#10161f; --line:#202a35;
+  --gold:#e8b435; --gold2:#ffd97a; --text:#e9e7e0; --muted:#93a0ad;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  background-image:radial-gradient(1100px 520px at 50% -8%, rgba(232,180,53,.10), transparent 60%);
+  color:var(--text);
+  font-family:"Segoe UI","Inter",system-ui,sans-serif;
+  line-height:1.65;
+}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px 90px}
+a{color:var(--gold)}
+
+.topbar{
+  position:sticky;top:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  background:rgba(7,9,13,.86);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);padding:12px 24px;
+}
+.topbar .tb{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.topbar .tb b{color:var(--gold)}
+.btn-pdf{
+  border:1px solid var(--gold);background:transparent;color:var(--gold);
+  padding:10px 24px;border-radius:999px;font-weight:600;font-size:14px;
+  cursor:pointer;letter-spacing:.08em;transition:.2s;
+}
+.btn-pdf:hover{background:var(--gold);color:#111}
+
+.cover{
+  min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:64px 24px;position:relative;overflow:hidden;
+  background:radial-gradient(900px 420px at 50% 0%, rgba(232,180,53,.12), transparent 55%);
+  border-bottom:1px solid var(--line);
+}
+.cover-inner{max-width:780px}
+.cover .brand{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-bottom:24px}
+.sun-svg{width:110px;color:var(--gold);margin-bottom:26px;filter:drop-shadow(0 0 30px rgba(232,180,53,.35))}
+.cover-kicker{font-size:13px;letter-spacing:.38em;text-transform:uppercase;color:var(--muted)}
+.cover-title{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(42px,9vw,82px);font-weight:700;letter-spacing:.05em;
+  margin:4px 0 0;color:var(--text);
+}
+.cover-sub{font-size:clamp(14px,2.2vw,19px);letter-spacing:.46em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+.cover-rule{width:130px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:26px auto}
+.cover-meta{list-style:none;font-size:13.5px;color:var(--muted)}
+.cover-meta li{margin:6px 0}
+
+.toc{
+  background:linear-gradient(180deg,var(--panel),rgba(0,0,0,0));
+  border:1px solid var(--line);border-radius:18px;
+  padding:34px 38px;margin:46px 0 10px;
+}
+.toc h2{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.toc-content{display:flex;flex-direction:column}
+.toc a{display:flex;gap:14px;padding:8px 4px;border-bottom:1px dashed var(--line);color:var(--text);transition:.15s}
+.toc a:hover{color:var(--gold);padding-left:10px}
+.toc .toc-num{color:var(--gold);font-variant-numeric:tabular-nums;min-width:30px}
+.toc .toc-h2{padding-left:14px;font-size:14px}
+.toc .toc-h3{padding-left:44px;font-size:13px;border-bottom:none;color:var(--muted)}
+.toc .toc-h3 .toc-num{min-width:38px}
+.toc .toc-h3:hover{color:var(--gold)}
+
+.ficha{
+  display:block;border:1px solid var(--line);border-radius:18px;
+  padding:36px 40px;margin:34px 0 14px;
+  background:linear-gradient(180deg,var(--panel),rgba(0,0,0,0));
+}
+.ficha h2{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.ficha .autores{list-style:none}
+.ficha .autores li{margin:12px 0}
+.ficha .autores b{color:var(--gold)}
+.ficha .perfil{display:block;font-size:13px;color:var(--muted)}
+.ficha .empresa{margin-top:18px;font-size:13.5px;color:var(--muted)}
+.ficha .empresa-nome{color:var(--gold);font-weight:600}
+.ficha .direitos{margin-top:18px;font-size:12px;color:var(--muted)}
+.ficha .versao{margin-top:14px;font-size:12px;color:var(--muted);text-align:right}
+
+main{margin-top:46px}
+main h1{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(24px,3.6vw,32px);letter-spacing:.02em;
+  margin:52px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line);position:relative;
+}
+main h1::after{content:"";position:absolute;left:0;bottom:-1px;width:90px;height:2px;background:var(--gold)}
+main h2{font-size:15.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--gold);margin:32px 0 8px}
+main h3{font-size:14.5px;font-weight:700;color:var(--text);margin:26px 0 8px;letter-spacing:.04em;border-left:3px solid var(--gold);padding-left:10px}
+main p{margin:10px 0;text-align:justify}
+ol{margin:12px 0;list-style:none}
+ol li{position:relative;padding:4px 0 4px 40px}
+ol li::before{
+  content:attr(value)")";
+  position:absolute;left:0;color:var(--gold);font-variant-numeric:tabular-nums;
+}
+ol.inc li{padding-left:34px;font-style:italic;color:var(--muted)}
+ol.inc li::before{content:attr(value);color:var(--gold);font-style:normal}
+
+table.dt{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:13.5px}
+table.dt th,table.dt td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+table.dt thead th{color:var(--gold);text-transform:uppercase;font-size:12px;letter-spacing:.06em;background:rgba(232,180,53,.06)}
+table.dt tbody tr:nth-child(even){background:rgba(255,255,255,.025)}
+table.dt td:first-child{font-weight:600;color:var(--gold);white-space:nowrap}
+
+footer{margin-top:70px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);text-align:center;letter-spacing:.05em}
+footer a{color:var(--muted)}
+
+@media print{
+  :root{--bg:#ffffff;--panel:#f7f7f5;--line:#cfcfcb;--gold:#7a6416;--text:#141414;--muted:#444}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;background-image:none;line-height:1.45}
+  .topbar,.no-print{display:none!important}
+  .cover{min-height:0;background:#fff;border-bottom:1px solid #ccc}
+  .cover-title{font-size:42px;color:#111}
+  .cover-sub{color:#7a6416}
+  .cover-rule{background:linear-gradient(90deg,transparent,#8a6d1d,transparent)}
+  .sun-svg{filter:none;width:80px}
+  .toc,.ficha{border-color:#ccc;background:#fff;border-radius:8px}
+  .toc a{border-color:#e0e0e0;color:#222}
+  main h1{break-before:page;page-break-before:always}
+  main h1[id="cap-1"]{break-before:auto;page-break-before:auto}
+  ol li::before{color:#7a6416}
+  table.dt th,table.dt td{border-color:#ccc;background:#fff;color:#222}
+  table.dt thead th{color:#7a6416;background:#f3efdf}
+  table.dt td:first-child{color:#3a3a3a;font-weight:600}
+  h3,a{color:#3a3a3a}
+}
+@page{size:A4;margin:16mm 14mm}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="tb">Memorial Descritivo <b>&middot; Energia Solar</b></div>
+  <button class="btn-pdf" onclick="window.print()">Gerar PDF</button>
+</div>
+
+    <section class="cover">
+      <div class="cover-inner">
+        <div class="brand">inoWatts Engenharia &middot; Soluções em Engenharia</div>
+        <svg class="sun-svg" viewBox="0 0 120 120" role="img" aria-label="Sol">
+          <g fill="none" stroke="currentColor" stroke-width="3">
+            <circle cx="60" cy="60" r="18"/>
+            <g stroke-linecap="round">
+              <line x1="60" y1="8"  x2="60" y2="20"/>
+              <line x1="60" y1="100" x2="60" y2="112"/>
+              <line x1="8"  y1="60"  x2="20" y2="60"/>
+              <line x1="100" y1="60"  x2="112" y2="60"/>
+              <line x1="23" y1="23" x2="32" y2="41"/>
+              <line x1="88" y1="23" x2="97" y2="41"/>
+              <line x1="23" y1="97" x2="32" y2="79"/>
+              <line x1="88" y1="97" x2="97" y2="79"/>
+              <line x1="9"  y1="36" x2="20" y2="44"/>
+              <line x1="9"  y1="84" x2="20" y2="76"/>
+              <line x1="111" y1="36" x2="100" y2="44"/>
+              <line x1="111" y1="84" x2="100" y2="76"/>
+            </g>
+          </g>
+        </svg>
+        <div class="cover-kicker">CADERNO DE ORIENTAÇÕES TÉCNICAS</div>
+        <h1 class="cover-title">MEMORIAL DESCRITIVO</h1>
+        <div class="cover-sub">ENERGIA SOLAR</div>
+        <div class="cover-rule"></div>
+        <ul class="cover-meta">
+          <li>Projeto fotovoltaico &mdash; conexão distribuída</li>
+          <li>Norma Técnica CPFL nº 15303 &middot; REN ANEEL nº 1.000/2021</li>
+        </ul>
+      </div>
+    </section>
+    
+<div class="wrap">
+  <section class="toc">
+    <h2>Tópicos deste memorial</h2>
+    <div class="toc-content">
+    <a class="toc-h1" href="#1"><span class="toc-num">1</span>SISTEMA FOTOVOLTAICO DE MICROGERAÇÃO DISTRIBUÍDA</a>
+<a class="toc-h2" href="#1-1"><span class="toc-num">1-1</span>Descrição do sistema fotovoltaico</a>
+<a class="toc-h3" href="#1-1-1"><span class="toc-num">1-1-1</span>Generalidades</a>
+<a class="toc-h3" href="#1-1-2"><span class="toc-num">1-1-2</span>Módulos fotovoltaicos</a>
+<a class="toc-h3" href="#1-1-3"><span class="toc-num">1-1-3</span>Inversores</a>
+<a class="toc-h3" href="#1-1-4"><span class="toc-num">1-1-4</span>Estrutura de fixação</a>
+<a class="toc-h3" href="#1-1-5"><span class="toc-num">1-1-5</span>Cabos e conectores</a>
+<a class="toc-h3" href="#1-1-6"><span class="toc-num">1-1-6</span>Monitoramento</a>
+<a class="toc-h3" href="#1-1-7"><span class="toc-num">1-1-7</span>Desempenho energético</a>
+<a class="toc-h2" href="#1-2"><span class="toc-num">1-2</span>Módulos fotovoltaicos - Características técnicas</a>
+<a class="toc-h3" href="#1-2-1"><span class="toc-num">1-2-1</span>Datasheet técnico</a>
+<a class="toc-h2" href="#1-3"><span class="toc-num">1-3</span>Inversores - Características técnicas</a>
+<a class="toc-h3" href="#1-3-1"><span class="toc-num">1-3-1</span>Aspectos gerais</a>
+<a class="toc-h3" href="#1-3-2"><span class="toc-num">1-3-2</span>Especificações da entrada e saída</a>
+<a class="toc-h3" href="#1-3-3"><span class="toc-num">1-3-3</span>Proteções incorporadas</a>
+<a class="toc-h2" href="#1-4"><span class="toc-num">1-4</span>Divisão dos arranjos fotovoltaicos (strings) e tensões de operação</a>
+<a class="toc-h3" href="#1-4-1"><span class="toc-num">1-4-1</span>Distribuição dos strings por inversor</a>
+<a class="toc-h3" href="#1-4-2"><span class="toc-num">1-4-2</span>Tensões e correntes dos arranjos</a>
+<a class="toc-h2" href="#1-5"><span class="toc-num">1-5</span>Aprovação da conexão e inversão do fluxo de potência</a>
+<a class="toc-h2" href="#1-6"><span class="toc-num">1-6</span>Documentação técnica recomendada - Ligação Nova BT + Microgeração</a>
+    </div>
+  </section>
+  
+    <section class="ficha">
+      <h2>Engenheiros Responsáveis</h2>
+      <ul class="autores">
+        <li><b>Andreison de Castro</b><span class="perfil">Técnico em Eletrônica</span><span class="perfil">Engenheiro Eletricista</span><span class="perfil">Mestre em Computação Aplicada</span></li><li><b>Cristian Borges</b><span class="perfil">Técnico em Eletrônica</span><span class="perfil">Engenheiro Eletricista</span><span class="perfil">Pós Graduado em Segurança do Trabalho</span></li>
+      </ul>
+      <div class="empresa">
+        <div class="empresa-nome">inoWatts Engenharia</div>
+        <div class="empresa-site">www.inowattsengenharia.com.br</div>
+        <p>Na inoWatts Engenharia, desenvolvemos soluções inteligentes para otimizar processos, reduzir custos e resolver desafios técnicos com inovação e eficiência. Conheça nossos serviços e descubra como podemos agregar valor ao seu negócio.</p>
+        <p>Saiba mais: https://inowattsengenharia.com.br</p>
+      </div>
+      <p class="direitos">Todos os direitos reservados para este modelo. Nenhuma parte desta publicação
+      poderá ser reproduzida ou transmitida de qualquer modo ou por qualquer outro tipo de sistema de
+      armazenamento e transmissão de informação, sem prévia autorização expressa da inoWatts Engenharia.</p>
+      <p class="versao">Documento. Versão 01, 2019</p>
+    </section>
+    
+  <main>
+  <h1 id="cap-1">SISTEMA FOTOVOLTAICO DE MICROGERAÇÃO DISTRIBUÍDA</h1>
+<h2 id="sec-1-1">Descrição do sistema fotovoltaico</h2>
+<h3 id="sec-1-1-1">Generalidades</h3>
+<p>O sistema de geração fotovoltaica distribuída será instalado na unidade consumidora "Station",<br>localizada na Rua Dr. Vergueiro, s/nº - Vila Rodrigues, Passo Fundo/RS, CEP 99070-170, integrante<br>da entrada de serviço deste memorial, com conexão à rede de distribuição da RGE Sul (Grupo CPFL<br>Energia), nos termos da Norma Técnica CPFL nº 15303 (conexão de micro e minigeração distribuída),<br>da Norma Técnica CPFL nº GED 119, da REN ANEEL nº 1.000/2021 e demais normas aplicáveis.</p>
+<p>O sistema proposto, com potência instalada de 104,78 kWp (minigeração distribuída), é composto<br>por equipamentos Grupo Intelbras, conforme proposta comercial nº PROJ26071574983, com as<br>características apresentadas nesta seção.</p>
+<h3 id="sec-1-1-2">Módulos fotovoltaicos</h3>
+<p>- 169 (cento e sessenta e nove) módulos fotovoltaicos monocristalinos Intelbras, modelo<br>  EMSS-620B N-Type (Half Cell / Bifacial / N-Type), potência unitária de 620 Wp, totalizando<br>  104,78 kWp de potência instalada de geração;</p>
+<h3 id="sec-1-1-3">Inversores</h3>
+<p>- 02 (dois) inversores solares trifásicos On Grid Intelbras, modelos IONS-25K T4 AFCI (potência<br>  máxima de saída 25 kVA @ 380 V, 60 Hz, potência máxima de entrada 37,5 kWp, 3 MPPT x 2 strings)<br>  e IONS-50K T4 AFCI (potência máxima de saída 50 kVA @ 380 V, 60 Hz, potência máxima de entrada<br>  75 kWp, 4 MPPT x 2 strings), com topologia sem transformador, função AFCI (detecção e interrupção<br>  de arco elétrico em série), DPS Tipo I + II (CC) e Tipo II (CA), monitoramento de corrente da<br>  string fotovoltaica, grau de proteção IP66 e anticorrosão C5, conformidade com NBR 16150,<br>  Portaria INMETRO nº 140/2022, IEC 62109-1/2, IEC 62116, IEC 61000-6-3 e IEC 61727.</p>
+<h3 id="sec-1-1-4">Estrutura de fixação</h3>
+<p>A fixação dos módulos será realizada sobre mini-trilho (Solar Group), com grampos finais e<br>intermediários, parafusos brocantes e fita EPDM, conforme detalhamento das pranchas do projeto.</p>
+<h3 id="sec-1-1-5">Cabos e conectores</h3>
+<p>- Cabos solares 4,0 mm² (vermelho e preto, 600 m cada) para os circuitos CC;<br>- Cabo solar 6,0 mm² (verde claro, 100 m) para o aterramento funcional;<br>- conectores MC4 compatíveis (20 pares).</p>
+<h3 id="sec-1-1-6">Monitoramento</h3>
+<p>Acompanhamento da geração por meio da plataforma Solar Plus (App/Web), com datalogger integrado<br>de comunicação sem fio (WLAN) no(s) inversor(es).</p>
+<h3 id="sec-1-1-7">Desempenho energético</h3>
+<p>O sistema possui geração anual estimada de aproximadamente 144.600 kWh (referência do<br>fornecedor/revenda integradora), destinada prioritariamente ao autoconsumo da unidade acessante<br>e, quando excedente, ao Sistema de Compensação de Energia Elétrica (SCEE), nas condições da REN<br>ANEEL nº 1.000/2021 e da concessionária, mediante a aprovação prévia do Orçamento de Conexão.<br>Garantias: módulos com 15 anos de produto e 30 anos de desempenho (mínimo de 87,4% do<br>desempenho nominal ao final do prazo) e inversores com 10 anos de garantia.</p>
+<p>Os detalhamentos técnicos (arranjo físico dos módulos, estruturas de montagem, dimensionamento<br>dos circuitos CC e CA, proteções e aterramento do sistema, modelo de conexão e diagrama umifilar)<br>estão apresentados nas pranchas do projeto executivo e nos itens que se seguem neste memorial.</p>
+<h2 id="sec-1-2">Módulos fotovoltaicos - Características técnicas</h2>
+<h3 id="sec-1-2-1">Datasheet técnico</h3>
+<h2 id="sec-1-3">Inversores - Características técnicas</h2>
+<table class="dt"><thead><tr><th>Característica</th><th>Valor</th></tr></thead><tbody><tr><td>Fabricante / Modelo</td><td>Intelbras / EMSS-620B NTYPE</td></tr><tr><td>Tecnologia</td><td>Monocristalino, Half Cell, Bifacial, N-Type</td></tr><tr><td>Potência máxima (STC)</td><td>620 Wp (tolerância 0 ~ +3%)</td></tr><tr><td>Tensão de máxima potência (Vmp)</td><td>41,03 V</td></tr><tr><td>Corrente de máxima potência (Imp)</td><td>15,12 A</td></tr><tr><td>Tensão de circuito aberto (Voc)</td><td>49,38 V</td></tr><tr><td>Corrente de curto-circuito (Isc)</td><td>15,98 A</td></tr><tr><td>Eficiência do módulo</td><td>22,95%</td></tr><tr><td>Potência máxima (NMOT)</td><td>469 W</td></tr><tr><td>Tensão/Corrente máx. (NMOT)</td><td>38,55 V / 12,17 A</td></tr><tr><td>Tensão de circuito aberto (NMOT)</td><td>46,94 V</td></tr><tr><td>Corrente de curto-circuito (NMOT)</td><td>12,95 A</td></tr><tr><td>Coeficiente de temperatura (Pmax)</td><td>-0,29 %/°C</td></tr><tr><td>Coeficiente de temperatura (Voc)</td><td>-0,26 %/°C</td></tr><tr><td>Coeficiente de temperatura (Isc)</td><td>+0,045 %/°C</td></tr><tr><td>Temperatura nominal de operação (NMOT)</td><td>45 ± 2 °C</td></tr><tr><td>Temperatura de operação</td><td>-40 °C ~ +85 °C</td></tr><tr><td>Tensão máxima do sistema</td><td>1.500 Vcc</td></tr><tr><td>Tipo de célula</td><td>N-Type - 132 células (6x22)</td></tr><tr><td>Dimensões do módulo</td><td>2.382 x 1.134 x 30 mm</td></tr><tr><td>Peso</td><td>32,50 kg</td></tr><tr><td>Cabo de saída</td><td>1.400 mm, seção 4,0 mm²</td></tr><tr><td>Conector</td><td>Compatível com MC4</td></tr><tr><td>Caixa de junção</td><td>IP68, 3 diodos bypass</td></tr><tr><td>Carga de vento/neve (frontal)</td><td>5.400 Pa</td></tr><tr><td>Carga de vento (traseira)</td><td>2.400 Pa</td></tr><tr><td>Certificação INMETRO</td><td>Registro 002637/2026</td></tr><tr><td>Garantia</td><td>15 anos de produto + 30 anos de desempenho</td></tr></tbody></table>
+<h3 id="sec-1-3-1">Aspectos gerais</h3>
+<p>Inversores solares trifásicos On Grid, sem transformador, fabricante Intelbras, família IONS T4<br>com AFCI (detecção e interrupção de arco elétrico em série) e classe de proteção IP66/anticorrosão<br>C5, com as especificações a seguir.</p>
+<h3 id="sec-1-3-2">Especificações da entrada e saída</h3>
+<h3 id="sec-1-3-3">Proteções incorporadas</h3>
+<table class="dt"><thead><tr><th>Característica</th><th>IONS-25K T4 AFCI</th><th>IONS-50K T4 AFCI</th></tr></thead><tbody><tr><td>Potência de saída CA nominal</td><td>25 kVA @ 40 °C</td><td>50 kVA @ 40 °C</td></tr><tr><td>Potência máx. de saída CA</td><td>27,5 kVA</td><td>55 kVA</td></tr><tr><td>Potência máx. de entrada CC</td><td>37,5 kWp</td><td>75 kWp</td></tr><tr><td>Tensão máx. de entrada (Vcc)</td><td>1.100 V</td><td>1.100 V</td></tr><tr><td>Tensão de operação/inicialização</td><td>160/180 V</td><td>160/200 V</td></tr><tr><td>Faixa de tensão MPPT</td><td>160 - 1.000 V</td><td>160 - 1.000 V</td></tr><tr><td>Faixa MPPT p/ potência nominal</td><td>400 - 800 V</td><td>500 - 800 V</td></tr><tr><td>Número de MPPTs / strings p/ MPPT</td><td>3 / 2</td><td>4 / 2</td></tr><tr><td>Corrente máx. de entrada</td><td>90 A (3 x 30 A)</td><td>120 A (4 x 30 A)</td></tr><tr><td>Corrente máx. de curto-circuito</td><td>120 A (3 x 40 A)</td><td>160 A (4 x 40 A)</td></tr><tr><td>Corrente nominal de saída CA</td><td>36,2 A</td><td>72,5 A</td></tr><tr><td>Tensão nominal de saída CA</td><td>220/380 V</td><td>220/380 V</td></tr><tr><td>Frequência nominal</td><td>60 Hz (55-65 Hz)</td><td>60 Hz (55-65 Hz)</td></tr><tr><td>Conexão com a rede</td><td>Trifásica 3F/N/PE</td><td>Trifásica 3F/N/PE</td></tr><tr><td>Eficiência máxima</td><td>98,4%</td><td>98,5%</td></tr><tr><td>Grau de proteção</td><td>IP66 / C5</td><td>IP66 / C5</td></tr><tr><td>Monitoramento</td><td>Solar Plus (App/Web) + DTM Wi-Fi</td><td>Solar Plus (App/Web) + DTM Wi-Fi</td></tr><tr><td>Garantia</td><td>10 anos</td><td>10 anos</td></tr></tbody></table>
+<h2 id="sec-1-4">Divisão dos arranjos fotovoltaicos (strings) e tensões de operação</h2>
+<table class="dt"><thead><tr><th>Proteção incorporada</th><th>IONS-25K T4 AFCI</th><th>IONS-50K T4 AFCI</th></tr></thead><tbody><tr><td>AFCI - arco elétrico em série</td><td>Sim</td><td>Sim</td></tr><tr><td>DPS Tipo I + II (CC) / Tipo II (CA)</td><td>Sim</td><td>Sim</td></tr><tr><td>Monitoramento de rede / anti-ilhamento</td><td>Sim</td><td>Sim</td></tr><tr><td>Monitoramento da corrente da string</td><td>Sim</td><td>Sim</td></tr><tr><td>Chave CC interna</td><td>Sim</td><td>Sim</td></tr><tr><td>Proteção CC reversa</td><td>Sim</td><td>Sim</td></tr><tr><td>Proteção de curto-circuito CA</td><td>Sim</td><td>Sim</td></tr><tr><td>Classe/proteção</td><td>II (CC) / III (CA)</td><td>II (CC) / III (CA)</td></tr></tbody></table>
+<h3 id="sec-1-4-1">Distribuição dos strings por inversor</h3>
+<p>A matriz fotovoltaica com 169 módulos é distribuída por inversor, conforme tabela abaixo,<br>respeitando os limites de tensão, corrente e potência de cada equipamento. Dados calculados<br>em condições STC (Irradiância 1.000 W/m², AM 1,5 e T=25 °C):</p>
+<p>(1) No IONS-50K, a string 1 do MPPT 1 será composta por 10 módulos (6.200 Wp), em função do<br>arranjo físico dos módulos; as demais 7 strings terão 15 módulos cada.</p>
+<table class="dt"><thead><tr><th>Inversor</th><th>MPPTs</th><th>Total de strings</th><th>Módulos por string</th><th>Potência por string</th><th>Potência no inversor</th></tr></thead><tbody><tr><td>IONS-25K T4 AFCI</td><td>3</td><td>6 (2 por MPPT)</td><td>9</td><td>5.580 Wp</td><td>54 módulos = 33,48 kWp</td></tr><tr><td>IONS-50K T4 AFCI</td><td>4</td><td>8 (2 por MPPT)</td><td>15 (1)</td><td>9.300 Wp</td><td>115 módulos = 71,3 kWp</td></tr></tbody></table>
+<p>Verificação da quantidade máxima de módulos conforme a potência de cada inversor: no IONS-25K,<br>as 6 strings com 9 módulos totalizam 33,48 kWp, dentro da potência máxima de entrada de 37,5 kWp,<br>com 11,16 kWp por MPPT; no IONS-50K, os 115 módulos totalizam 71,3 kWp, dentro da potência máxima<br>de entrada de 75 kWp.</p>
+<h3 id="sec-1-4-2">Tensões e correntes dos arranjos</h3>
+<p>As tensões de operação das strings encontram-se dentro da faixa de ajuste dos MPPTs dos inversores<br>(160 a 1.000 V): a string com 15 módulos opera em 615,5 V, dentro da faixa de máxima eficiência<br>(500 a 800 V para o IONS-50K); a string com 9 módulos opera em 369,3 V, dentro da faixa de<br>operação do MPPT do IONS-25K; e a string com 10 módulos opera em 410,3 V. Verificada a condição<br>de temperatura mínima da região (coeficiente de temperatura do Voc de -0,26 %/°C), a tensão de<br>circuito aberto a frio (a -5 °C) atinge no máximo 798,5 V (string de 15 módulos), permanecendo<br>com margem de segurança abaixo do limite máximo de entrada de 1.100 V dos inversores.</p>
+<table class="dt"><thead><tr><th>Tensão das strings</th><th>IONS-25K (9 módulos)</th><th>IONS-50K (15 módulos)</th><th>IONS-50K (10 módulos)</th></tr></thead><tbody><tr><td>Tensão de operação (Vmp)</td><td>369,3 V</td><td>615,5 V</td><td>410,3 V</td></tr><tr><td>Tensão de circuito aberto (Voc)</td><td>444,4 V</td><td>740,7 V</td><td>493,8 V</td></tr><tr><td>Corrente de operação (Imp)</td><td>15,12 A</td><td>15,12 A</td><td>15,12 A</td></tr><tr><td>Corrente de curto (Isc)</td><td>15,98 A</td><td>15,98 A</td><td>15,98 A</td></tr></tbody></table>
+<h2 id="sec-1-5">Aprovação da conexão e inversão do fluxo de potência</h2>
+<p>A conexão do sistema de minigeração distribuída previsto neste projeto está condicionada à<br>análise e à aprovação prévia da CPFL (distribuidora), por meio dos estudos técnicos e do<br>Orçamento de Conexão, nos termos da REN nº 1.000/2021 da ANEEL e da Norma Técnica CPFL<br>nº 15303, v. 13.0 (publicada em 22/12/2025). Dessa forma, a potência instalada<br>apresentada neste memorial somente poderá ser efetivada em sua plena capacidade após a<br>aprovação da CPFL, observados os limites que vierem a ser estabelecidos no Orçamento de<br>Conexão (potência de conexão aprovada e restrições de injeção aplicáveis).</p>
+<p>No âmbito dos estudos de conexão, a CPFL avaliará a ocorrência de inversão do fluxo de<br>potência no posto de transformação da distribuidora que atende a unidade consumidora ou no<br>disjuntor do alimentador, conforme o § 1º do art. 73 da REN nº 1.000/2021. Na hipótese de<br>a conexão na potência pretendida implicar inversão do fluxo, a CPFL disponibilizará no<br>Orçamento de Conexão a análise e a demonstração da inversão, incluindo a capacidade máxima<br>de conexão e de escoamento sem inversão de fluxo, bem como a análise das opções<br>consideradas viáveis e a de menor custo global, com as responsabilidades de cada parte<br>(item 6.15.1 da Norma Técnica nº 15303). Dentre as opções a serem oferecidas, o consumidor<br>poderá optar, conforme os incisos I a V do § 1º do art. 73 da REN nº 1.000/2021:</p>
+<ol class="inc">
+<li class="inciso" value="I">reconfiguração dos circuitos e remanejamento da carga;</li>
+<li class="inciso" value="II">definição de outro circuito elétrico para conexão da geração distribuída;</li>
+<li class="inciso" value="III">conexão em nível de tensão superior ao disposto no inciso I do caput do art. 23;</li>
+<li class="inciso" value="IV">redução da potência injetável de forma permanente; e</li>
+<li class="inciso" value="V">redução da potência injetável em dias e horários pré-estabelecidos ou de forma<br>     dinâmica.</li>
+</ol>
+<p>As opções I a III, quando consideradas viáveis, dependem de adequações no sistema de<br>distribuição e seguem as regras de custeio e de participação financeira da REN nº 1.000/2021,<br>ficando a conexão na potência pretendida condicionada à implementação das obras correspondentes.<br>As opções IV e V (Limite de Potência Injetável – LPI) dependem exclusivamente do consumidor,<br>que deverá implementar o Sistema de Controle de Redução da Potência Injetável (SCRPI), com o<br>LPI definido no Orçamento de Conexão e formalizado em contrato (art. 83, § 9º da REN nº 1.000/2021),<br>atendendo aos requisitos mínimos do Anexo I da Norma Técnica CPFL nº 15303, com apresentação da<br>Declaração de Conformidade preenchida e assinada, certificados/manuais/datasheets do SCRPI,<br>Anexo A do Orçamento de Conexão indicando o inciso optado, e ART do responsável técnico com<br>responsabilização pelo estudo da aplicação do SCRPI (item 6.8.8 da referida norma).</p>
+<p>Caminho Zero Grid (sem exportação de energia): na modalidade em que o sistema não injete<br>energia na rede de distribuição, a análise de inversão do fluxo fica afastada, por aplicação<br>da art. 73-A da REN nº 1.000/2021 (incluída pela REN nº 1.098/2024, de 23/07/2024). Nesse caso:<br>(i) o sistema deve atender aos requisitos mínimos do Anexo I da Norma Técnica CPFL nº 15303;<br>(ii) é obrigatória a aprovação da CPFL por meio do Orçamento de Conexão; (iii) em hipótese<br>alguma poderá haver exportação de energia na rede da distribuidora; (iv) no ambiente de<br>contratação regulada (ACR), a unidade consumidora participa do SCEE apenas como beneficiária,<br>sem geração de créditos; e (v) a conexão em baixa tensão (potência instalada até 75 kW) ou em<br>média tensão será solicitada pelo serviço específico no site de Projetos Particulares, com<br>apresentação do termo de Declaração de Conformidade. Para microgeração que se enquadre nos<br>critérios de gratuidade e na modalidade autoconsumo local, com potência instalada de geração<br>igual ou inferior a 7,5 kW (denominada "Fast Track"), aplica-se o disposto no art. 73-A,<br>mediante aceite das condições do § 2º do referido artigo no formulário do Anexo E; os<br>consumidores que utilizam SCRPI não podem optar por essa modalidade.</p>
+<p>A nível de qualquer improcedência, destaca-se que a não observância das limitações impostas,<br>ainda que por eventual mau funcionamento dos dispositivos instalados pelo consumidor, implica<br>conexão à revelia, devendo a distribuidora suspender imediatamente o fornecimento de energia<br>(art. 353) e proceder a recuperação do consumo não faturado (art. 655-F, ambos da REN nº 1.000/2021).</p>
+<h2 id="sec-1-6">Documentação técnica recomendada - Ligação Nova BT + Microgeração</h2>
+<p>De acordo com a Norma Técnica CPFL nº 15303, para a "solicitação de ligação nova em baixa<br>tensão com sistema de microgeração distribuída", devem ser apresentadas aos projetos, no<br>processo de solicitação de conexão, os seguintes documentos:</p>
+<ol>
+<li value="1">Documento de identificação do consumidor;</li>
+<li value="2">Número de registro válido no conselho profissional competente do responsável técnico e<br>   ART/TRT do projeto e execução;</li>
+<li value="3">Anexo E (Formulário de Solicitação de Orçamento de Conexão para Microgeração e<br>   Minigeração Distribuída), devidamente preenchido e assinado;</li>
+<li value="4">Anexo F (versão vigente deste documento ou preenchimento no Serviço 60), considerando<br>   todos os itens aplicáveis ao projeto;</li>
+<li value="5">Diagrama unifilar, de acordo com a potência de geração pretendida para conexão, conforme<br>   descrito nos respectivos modelos de formulários do Anexo E;</li>
+<li value="6">Certificado(s) do(s) inversor(es)utilizado(s), em arquivo "pdf";</li>
+<li value="7">Planta de localização georreferenciada (com os limites da propriedade, Rua de localização,<br>   entre Avenidas e referência elétrica chegada ao ponto de conexão);</li>
+<li value="8">Documento, com data, que comprove a propriedade e/ou posse do imóvel em que se localizam<br>   as instalações do consumidor e demais usuários;</li>
+<li value="9">Relação de licenças e autorizações de responsabilidade do consumidor e da distribuidora;</li>
+<li value="11">Detalhamento das cargas especiais, que possam provocar perturbações no sistema de<br>    distribuição, quando aplicável; e</li>
+<li value="12">Declaração para o uso do Sistema de Controle de Redução da Potência Injetável (SCRPI),<br>    conforme previsto no Anexo I desta norma técnica, quando aplicável.</li>
+</ol>
+<p>Observação: a numeração dos itens acima segue a original do documento da CPFL (não existe o<br>item 10 no documento da CPFL).</p>
+  </main>
+  <footer>
+    &copy; inoWatts Engenharia &bullet; www.inowattsengenharia.com.br &middot; Documento. Versão 01, 2019
+  </footer>
+</div>
+</body>
+</html>
